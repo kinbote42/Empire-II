@@ -1,0 +1,64 @@
+new screen with worlds on it.  ask for new map.
+
+=================
+when deploying ships ask for origin, destination, warp speed (1-9) and then you arrow through the names of the ships that are capable of that warp speed - pressing enter to add them to the fleet
+- pressing space will cancel out the send.
+
+
+
+
+===================
+original notes from c64 code.
+ge3
+tp$ sp% (speed) pr% (max power) ud% (required dilithium) tb% (turns to build)
+
+line 630 b=tb%(a):print"q Turns to build:";int(100/b)+2+(int(100/b)=100/b)
+
+scoutship 9 8 2 100
+transport  4 15 0 34
+light cruiser 6 35 4 25
+heavy cruiser  8 60 7 20
+destroyer 7 85 10 15
+starbase 0 115 12 6 
+dreadnought 8 105 14 10
+
+systems
+warp engines 20 .9
+sensors 21 .8
+phasers 17 .75
+photon tubes 20 .6
+superstructure 9 .4
+life support 7 1
+shields 0 1.2
+
+damages
+no
+minimal
+slight
+minor
+moderate
+heavy
+extreme
+HULL SHATTERING
+
+
+planet fields
+==============
+x, y
+technology
+defense
+dilithium 5,2
+tritanium 10,4
+numeber of ships
+visited by
+owner
+
+ship fields
+===========
+name fields
+max warp
+max power
+turns to build
+required dilithium
+
+
